@@ -201,3 +201,9 @@ Pertama perbarui pada file `api.service.ts` sehingga menjadi seperti gambar di b
 ![image](https://user-images.githubusercontent.com/62320821/79439031-8c456400-7ffe-11ea-9f13-9e5b912b5249.png)
 
 Lalu jalankan aplikasi Angular dan coba periksa apakah data alamat nya ada yang salah atau data yang sudah tersedia dengan memeriksa **Network** pada browser
+
+![image](https://user-images.githubusercontent.com/62320821/79439614-3f15c200-7fff-11ea-91dc-49a617610306.png)
+
+Gambar di atas adalah respon data yang dihasilkan oleh fungsi `getData(). `
+
+Kemudian perbarui file `app.component.html` sehingga seperti pada kode berikut :
