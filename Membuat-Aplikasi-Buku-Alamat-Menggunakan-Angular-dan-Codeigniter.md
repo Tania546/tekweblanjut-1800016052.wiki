@@ -114,6 +114,7 @@ Dialog detail alamat digunakan untuk menampilkan data alamat secara detail.
 Buatlah komponen baru dengan menuliskan perintah berikut ini pada terminal.
 
  `ng generate component detail-alamat`
+
 ![image](https://user-images.githubusercontent.com/62320821/79417333-f993cd80-7fdb-11ea-831d-5763dd9b8dbf.png)
 
 Tambahkan kode HTML berikut ini pada `detail-alamat.component.html` :
@@ -125,4 +126,8 @@ Kemudian panggil fungsi `detailAlamat()` melalui tombol DETAIL pada list menu.
 
 Lalu kita akan membuat dialog konfirmasi hapus data. Konfirmasi ini dilakukan untuk menghapus data dan memastikan bahwa pengguna benar-benar akan menghapus data.
  `ng generate component dialog-konfirmasi`
+
+![image](https://user-images.githubusercontent.com/62320821/79429795-38348280-7ff2-11ea-8b03-6c327e9b38e1.png)
+
+Ketiga, tambahkan kode HTML pada file `dialog-konfirmasi/dialog-konfirmasi.html.`
 
