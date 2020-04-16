@@ -267,3 +267,9 @@ Sesuaikan file `tambah-alamat.component.ts` menjadi seperti gambar di bawah ini 
 ![image](https://user-images.githubusercontent.com/62320821/79456217-4eedd000-8018-11ea-89fd-bfd8c3ca89d1.png)
 
 Variabel `data` akan diisi oleh data detail alamat jika nilai variabel itemData bernilai `null`. Lalu jangan lupa memodifikasi file `app.component.ts` untuk fungsi` buatAlamat()`agar fungsi `simpan(data)` memiliki dua fungsi.
+
+![image](https://user-images.githubusercontent.com/62320821/79457048-ba846d00-8019-11ea-9bb2-9da4072489c7.png)
+
+***
+# **Menghapus Data**
+Untuk menambahkan fungsi menghapus data, maka buka file `app.component.ts.` dan sesuaikan pada gambar di bawah ini :
