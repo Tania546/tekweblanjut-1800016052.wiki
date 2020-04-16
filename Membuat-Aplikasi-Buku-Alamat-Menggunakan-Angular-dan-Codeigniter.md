@@ -190,6 +190,10 @@ Kemudian coba buat data sample dengan mengeksekusi kode sql berikut ini:
 
 ![image](https://user-images.githubusercontent.com/62320821/79437513-7afb5800-7ffc-11ea-8b3f-b3b0dd8da6d7.png)
 
+Buka file pada application/config/database.php dan isikan buku_alamat pada atribut database sesuai dengan nama database yang sudah kita buat pada langkah pertama.
+
+![image](https://user-images.githubusercontent.com/62320821/79445279-9cf9d800-8006-11ea-8d64-3f63a44aa2d4.png)
+
 Maka hasilnya seperti gambar di bawah ini :
 
 ![image](https://user-images.githubusercontent.com/62320821/79437757-d3caf080-7ffc-11ea-856c-796b2957e631.png)
