@@ -70,3 +70,7 @@ Membuat desain card pada `app.component.html.` Gambar pada `matListAvatar` menga
 
 
 Menambahkan CSS pada app.component.css. CSS .container akan membuat tampilan card memiliki batas 100px di kanan dan kiri serta batas 50px di atas dan bawah.
+![image](https://user-images.githubusercontent.com/62320821/79415943-b97f1b80-7fd8-11ea-93c4-59bfb979e8e7.png)
+
+Membuat list menu, yaiut daftar menu yang akan kita tampilkan adalah DETAIL, EDIT, dan DELETE. seperti gambar di bawah ini :
+
