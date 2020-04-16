@@ -28,7 +28,7 @@ Sekarang kita akan memasang beberapa komponen UI kedalam aplikasi dengan langkah
 **app.module.ts** untuk menuliskan perintah-perintah program termasuk algoritma, buka file **app.module.ts** dan import modul material desain.
 Selanjutnya adalah memasukkan komponen MD kedalam file app.component.html. Hapus semua yang ada pada file tersebut dan ganti dengan komponen toolbar dibawah ini:
 
-
+![image](https://user-images.githubusercontent.com/62320821/79414585-39a38200-7fd5-11ea-90ef-90162880306e.png)
 
 Gambar di atas adalah hasil setelah melakukan dua langkah penerapan komponen desain.Dua langkah tersebut merupakan posedur umum untuk memasukkan komponen kedalam desain aplikasi yang akan dibuat. Selebihnya Anda dapat memasukkan komponen sesuai dengan kebutuhan dengan melihat referensi di situs resmi Material Desain untuk Angular (http://material.angular.io).
 
@@ -38,7 +38,6 @@ Desain User Interface (UI) yang akan kita buat adalah seperti pada gambar beriku
 ![image](https://user-images.githubusercontent.com/62320821/79413698-d9134580-7fd2-11ea-8883-1ee6c5c835a8.png)
 
 Alur aktivitas yang akan kita buat adalah sebagai berikut :
-
 Pengguna menekan tombol Tambah Alamat untuk membuat alamat baru kemudian sistem membuka dialog yang berisi formulir data alamat.
 1. Setiap daftar alamat berisi 3 menu yaitu DETAIL, EDIT, dan DELETE. Menu detail akan membuka dialog detail alamat. 
 2. Menu Edit akan membuka dialog edit data. Menu delete akan membuka dialog konfirmasi penghapusan data.
@@ -46,9 +45,11 @@ Pengguna menekan tombol Tambah Alamat untuk membuat alamat baru kemudian sistem 
 ***
 # **Membuat Toolbar**
 Sekarang kita akan tambahkan tombol Buat Alamat yang diletakkan pada sisi kanan Toolbar. Untuk membuatnya ikuti langkah berikut :
+
 ![image](https://user-images.githubusercontent.com/62320821/79413942-9140ee00-7fd3-11ea-888c-f572f305c2bb.png)
 
 Tambahkan modul komponen Button pada **app.module.ts**
+
 .....
 import {MatToolbarModule} from '@angular/material/toolbar';
 import {MatButtonModule} from '@angular/material/button';
@@ -62,5 +63,8 @@ MatCardModule,
 
 ![image](https://user-images.githubusercontent.com/62320821/79414394-b41fd200-7fd4-11ea-88ac-98a4689407a8.png)
 
+***
+# **Membuat Card Daftar Alamat**
+Card daftar alamat digunakan untuk menampilkan data alamat. Komponen yang dugunakan adalah Card, List, Icon, dan Button.
 
-
+Membuat desain card pada `app.component.html.` Gambar pada `matListAvatar` mengarah pada folder `src/assets`. Oleh sebab itu Anda perlu menambahkan gambar dengan nama `avatar.png` agar gambar tersebut muncul sebagai avatar pada list yang dibuat.
