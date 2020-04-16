@@ -6,7 +6,7 @@ Membuat project baru Angular dilakukan menggunakan command line (cmd), lalu Tuli
 `ng new buku-alamat`
 
 lalu perintah tersebut akan menghasilkan `output Would you like to add Angular routing? (y/N).` Ketik y untuk membuat Angular Routing yang berfungsi untuk mengatur navigasi halaman.
-Selanjutnya akan muncul pertanyaan Which stylesheet format would you like to use?. Pilihlah CSS untuk membuat pengaturan style desain menggunakan CSS. Seperti gambar di bawah ini :
+Selanjutnya akan muncul pertanyaan `Which stylesheet format would you like to use?.` Pilihlah CSS untuk membuat pengaturan style desain menggunakan CSS. Seperti gambar di bawah ini :
 
 ![image](https://user-images.githubusercontent.com/62320821/79411472-17a60180-7fcd-11ea-866b-a630eaebe0b2.png)
 
