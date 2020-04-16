@@ -273,3 +273,14 @@ Variabel `data` akan diisi oleh data detail alamat jika nilai variabel itemData 
 ***
 # **Menghapus Data**
 Untuk menambahkan fungsi menghapus data, maka buka file `app.component.ts.` dan sesuaikan pada gambar di bawah ini :
+
+![image](https://user-images.githubusercontent.com/62320821/79457444-6e85f800-801a-11ea-9a72-81b6351ac8dd.png)
+
+Pastikan perintah hapus pada tombol sudah dilengkapi dengan paramter `id` data pada `file app.component.html`
+***
+# **Mendidtribusikan Aplikasi ke Website**
+Pertama buka cmd lalu tuliskan perintah sebagai berikut :
+
+`ng build --base-href ./`
+
+Maka Perintah tersebut akan menciptkan `dist` pada proyek Angular
