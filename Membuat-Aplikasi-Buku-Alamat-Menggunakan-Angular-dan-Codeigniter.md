@@ -4,6 +4,7 @@ Kemudian Instalasi Angular ini tersedia dalam berbagai macam Sistem Operasi (SO)
 # **Memulai Angular**
 Membuat project baru Angular dilakukan menggunakan command line (cmd), lalu Tulislah perintah sebagai berikut :
 `ng new buku-alamat`
+
 lalu perintah tersebut akan menghasilkan `output Would you like to add Angular routing? (y/N).` Ketik y untuk membuat Angular Routing yang berfungsi untuk mengatur navigasi halaman.
 Selanjutnya akan muncul pertanyaan Which stylesheet format would you like to use?. Pilihlah CSS untuk membuat pengaturan style desain menggunakan CSS. Seperti gambar di bawah ini :
 
@@ -74,3 +75,15 @@ Menambahkan CSS pada app.component.css. CSS .container akan membuat tampilan car
 
 Membuat list menu, yaiut daftar menu yang akan kita tampilkan adalah DETAIL, EDIT, dan DELETE. seperti gambar di bawah ini :
 
+![image](https://user-images.githubusercontent.com/62320821/79416187-5a6dd680-7fd9-11ea-8d22-90e6f4d28cfa.png)
+
+Tambahkan kode pada `app.module.ts`
+import {MatMenuModule} from '@angular/material/menu';
+@NgModule({
+  ...
+  imports: [
+    ...
+    MatMenuModule
+  ],
+***
+# **Dialog Penambahan Alamat**
