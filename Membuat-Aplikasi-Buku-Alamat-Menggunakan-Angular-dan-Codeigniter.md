@@ -163,4 +163,9 @@ Kemudian kita membuat `api.service.ts` dengan menjalankan perintah berikut ini m
 
 ![image](https://user-images.githubusercontent.com/62320821/79434108-19d18580-7ff8-11ea-939a-b2efba295c89.png)
 
-Perintah `ng g service api` akan menciptakan dua file yaitu `api.service.spec.ts` dan `api.service.ts.` Tuliskan kode berikut ini pada file `api.service.ts.`
+Perintah `ng g service api` akan menciptakan dua file yaitu `api.service.spec.ts` dan `api.service.ts.` 
+Tuliskan kode berikut ini pada file `api.service.ts.`
+
+![image](https://user-images.githubusercontent.com/62320821/79434462-9ebc9f00-7ff8-11ea-86ae-5fcaeee5b9b2.png)
+
+Selanjutnya membuat fungsi di `api.service.ts`. Seperti gambar di bawah ini :
