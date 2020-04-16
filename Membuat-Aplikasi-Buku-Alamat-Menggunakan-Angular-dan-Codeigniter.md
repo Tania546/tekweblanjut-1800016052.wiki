@@ -161,5 +161,6 @@ Pastikan folder kalian `rest-api`, sebagai gambar di bawah ini :
 Kemudian kita membuat `api.service.ts` dengan menjalankan perintah berikut ini melalui terminal.
 `ng g service api`
 
+![image](https://user-images.githubusercontent.com/62320821/79434108-19d18580-7ff8-11ea-939a-b2efba295c89.png)
 
 Perintah `ng g service api` akan menciptakan dua file yaitu `api.service.spec.ts` dan `api.service.ts.` Tuliskan kode berikut ini pada file `api.service.ts.`
