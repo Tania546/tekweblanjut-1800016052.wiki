@@ -150,4 +150,6 @@ Pada tahap ini kalian akan menggunakan aplikasi xampp yang dapat membantu kalian
 
 API (Application Programming Interface) ini digunakan untuk media komunikasi antara aplikasi Angular dengan database. Hal ini dilakukan karena Angular tidak dapat berkomunikasi secara langsung dengan SQL database yang ada pada server. API bertugas untuk mengambil, menyimpan, memperbarui, atau menghapus data dari database jika ada permintaan dari aplikasi angular untuk kemudian memberikan respon kepada aplikasi Angular tentang permintaan yang dikirim.
 
-Kemudian kalian Unduh file dari repositori github https://github.com/faridsurya/restapi_codeigniter3. Ekstraksi file aplikasi dan pindahkan pada folder htdocs pada XAMPP. Ubah nama folder menjadi rest-api. 
+Kemudian kalian Unduh file dari repositori github https://github.com/faridsurya/restapi_codeigniter3. Ekstraksi file aplikasi dan pindahkan pada folder htdocs pada XAMPP. Ubah nama folder menjadi rest-api. Seperti gambar di bawah ini :
+
+![image](https://user-images.githubusercontent.com/62320821/79433059-dc202d00-7ff6-11ea-980f-bb8da8d5bced.png)
