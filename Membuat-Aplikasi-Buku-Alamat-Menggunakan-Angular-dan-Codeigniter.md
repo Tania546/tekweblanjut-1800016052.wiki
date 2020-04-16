@@ -25,12 +25,13 @@ Material desain dapat diakses melalui http://material.angular.io. Untuk menginte
 ![image](https://user-images.githubusercontent.com/62320821/79412694-4d98b500-7fd0-11ea-95ae-06b4c80d3612.png)
 
 Sekarang kita akan memasang beberapa komponen UI kedalam aplikasi dengan langkah berikut ini:
-**app.module.ts** untuk menuliskan perintah-perintah program termasuk algoritma, buka file app.module.ts dan import modul material desain.
+**app.module.ts** untuk menuliskan perintah-perintah program termasuk algoritma, buka file **app.module.ts** dan import modul material desain.
 Selanjutnya adalah memasukkan komponen MD kedalam file app.component.html. Hapus semua yang ada pada file tersebut dan ganti dengan komponen toolbar dibawah ini:
 
 ![image](https://user-images.githubusercontent.com/62320821/79413547-6d30dd00-7fd2-11ea-8f9a-0b50f601403b.png)
 
 Gambar di atas adalah hasil setelah melakukan dua langkah penerapan komponen desain.Dua langkah tersebut merupakan posedur umum untuk memasukkan komponen kedalam desain aplikasi yang akan dibuat. Selebihnya Anda dapat memasukkan komponen sesuai dengan kebutuhan dengan melihat referensi di situs resmi Material Desain untuk Angular (http://material.angular.io).
+
 ***
 # **Membuat Desain UI**
 Desain User Interface (UI) yang akan kita buat adalah seperti pada gambar berikut :
@@ -45,6 +46,19 @@ Pengguna menekan tombol Tambah Alamat untuk membuat alamat baru kemudian sistem 
 ***
 # **Membuat Toolbar**
 Sekarang kita akan tambahkan tombol Buat Alamat yang diletakkan pada sisi kanan Toolbar. Untuk membuatnya ikuti langkah berikut :
+![image](https://user-images.githubusercontent.com/62320821/79413942-9140ee00-7fd3-11ea-888c-f572f305c2bb.png)
+
+Tambahkan modul komponen Button pada **app.module.ts**
+.....
+import {MatToolbarModule} from '@angular/material/toolbar';
+import {MatButtonModule} from '@angular/material/button';
+.....
+imports: [
+..
+MatToolbarModule,   
+MatButtonModule,
+MatCardModule,
+],
 
 
 
