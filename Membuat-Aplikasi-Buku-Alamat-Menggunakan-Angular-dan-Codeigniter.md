@@ -222,5 +222,8 @@ Coba lakukan penambahan data pada server, maka secara otomatis data akan tampil 
 
 ***
 # **Menambahkan Data Baru**
+![image](https://user-images.githubusercontent.com/62320821/79446104-ec8cd380-8007-11ea-9722-48cae612837d.png)
 
-Fungsi simpan(data) akan mengirimkan data ke server dengan metode POST. Data tersebut akan diterima oleh aplikasi API Codeigniter melalui fungsi data_post() pada Class Api.php.
+Fungsi` simpan(data)` akan mengirimkan data ke server dengan metode POST. Data tersebut akan diterima oleh aplikasi API Codeigniter melalui fungsi data_post() pada Class `Api.php.`
+
+buka file `tambah-alamat.component.ts.`
