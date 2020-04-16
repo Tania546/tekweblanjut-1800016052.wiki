@@ -256,3 +256,10 @@ Lalu bukalah file pada file `detail-alamat.component.ts` dan sesuaikan kode sepe
 
 Selanjutnya buka file `detail-alamat.component.html`, seperti gambar di bawah ini :
 
+![image](https://user-images.githubusercontent.com/62320821/79454788-0503ea80-8016-11ea-8937-aefdd870b63b.png)
+
+`{{data.nama}} `akan menampilkan variabel nama yang diperoleh dari list data dan nama atribut pada objek data merupakan nama atribut yang ada pada database.
+
+***
+# **Memperbarui  Data**
+Sesuaikan file `tambah-alamat.component.ts` menjadi seperti gambar di bawah ini :
