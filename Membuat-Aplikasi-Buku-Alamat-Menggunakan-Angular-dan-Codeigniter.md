@@ -188,3 +188,12 @@ Kemudian coba buat data sample dengan mengeksekusi kode sql berikut ini:
 
 ![image](https://user-images.githubusercontent.com/62320821/79437513-7afb5800-7ffc-11ea-8b3f-b3b0dd8da6d7.png)
 
+Maka hasilnya seperti gambar di bawah ini :
+
+![image](https://user-images.githubusercontent.com/62320821/79437757-d3caf080-7ffc-11ea-856c-796b2957e631.png)
+
+Selanjutnya buka file `application/controllers/Api.php`
+kode di atas itu merupakan contoh API yang siap digunakan. Kemudian buka di browser `http://localhost/rest-api/index.php/api/data`
+
+Menampilkan Data pada Aplikasi Angular
+Pertama perbarui pada file `api.service.ts` sehingga menjadi seperti gambar di bawah ini :
