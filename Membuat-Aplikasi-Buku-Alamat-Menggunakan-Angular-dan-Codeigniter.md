@@ -28,7 +28,7 @@ Sekarang kita akan memasang beberapa komponen UI kedalam aplikasi dengan langkah
 **app.module.ts** untuk menuliskan perintah-perintah program termasuk algoritma, buka file **app.module.ts** dan import modul material desain.
 Selanjutnya adalah memasukkan komponen MD kedalam file app.component.html. Hapus semua yang ada pada file tersebut dan ganti dengan komponen toolbar dibawah ini:
 
-![image](https://user-images.githubusercontent.com/62320821/79413547-6d30dd00-7fd2-11ea-8f9a-0b50f601403b.png)
+
 
 Gambar di atas adalah hasil setelah melakukan dua langkah penerapan komponen desain.Dua langkah tersebut merupakan posedur umum untuk memasukkan komponen kedalam desain aplikasi yang akan dibuat. Selebihnya Anda dapat memasukkan komponen sesuai dengan kebutuhan dengan melihat referensi di situs resmi Material Desain untuk Angular (http://material.angular.io).
 
@@ -60,6 +60,7 @@ MatButtonModule,
 MatCardModule,
 ],
 
+![image](https://user-images.githubusercontent.com/62320821/79414394-b41fd200-7fd4-11ea-88ac-98a4689407a8.png)
 
 
 
