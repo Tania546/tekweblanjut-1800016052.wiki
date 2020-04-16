@@ -50,17 +50,16 @@ Sekarang kita akan tambahkan tombol Buat Alamat yang diletakkan pada sisi kanan 
 
 Tambahkan modul komponen Button pada **app.module.ts**
 
-.....
 import {MatToolbarModule} from '@angular/material/toolbar';
 import {MatButtonModule} from '@angular/material/button';
-.....
+
 imports: [
-..
 MatToolbarModule,   
 MatButtonModule,
 MatCardModule,
 ],
 
+Tambahkan button pada app.component.html didalam Toolbar, seperti gambar di bawah ini :
 ![image](https://user-images.githubusercontent.com/62320821/79414394-b41fd200-7fd4-11ea-88ac-98a4689407a8.png)
 
 ***
