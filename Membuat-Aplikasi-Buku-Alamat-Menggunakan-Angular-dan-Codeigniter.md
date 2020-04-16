@@ -80,12 +80,12 @@ Aplikasi ini menggunakan MatDialog untuk menambahkan data baru. Tampilan dialog 
 
 ![image](https://user-images.githubusercontent.com/62320821/79416698-77ef7000-7fda-11ea-81e7-21c7e2270429.png)
 
-Membuat Component baru untuk membuat desain dialog. Melalui terminal,tuliskan perintah berikut 👍 
+Tambahkan modul MatDialog, MatFormField, dan MatInput pada `app.module.ts`
+
+Membuat Component baru untuk membuat desain dialog. Melalui terminal,tuliskan perintah berikut : 
 
  `ng generate component tambah-alamat`
 
 ![image](https://user-images.githubusercontent.com/62320821/79416885-f6e4a880-7fda-11ea-816e-a3412c8599fe.png)
 
-Tambahkan modul MatDialog, MatFormField, dan MatInput pada `app.module.ts`
-Membuat Component baru untuk membuat desain dialog. Melalui terminal,tuliskan perintah berikut : 
-
+Pada saat komponen baru dibuat, secara otomatis sistem Angular juga menambahkan kode baru pada `app.module.ts.` Karena komponen baru tersebut akan ditampilkan sebagai Dialog maka kita perlu menambahkan komponen tersebut pada atribut `EntryComponents` yang ada pada `app.module.ts.`
