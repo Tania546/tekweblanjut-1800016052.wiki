@@ -186,3 +186,5 @@ Pertama, Membuat Mysql database. Untuk melakukan hal ini, buatlah data pada Mysq
 Kemudian coba buat data sample dengan mengeksekusi kode sql berikut ini:
  INSERT INTO `alamat` (`id`, `nama`, `hp`, `email`, `alamat`, `kota`, `propinsi`,`kodepos`) VALUES (NULL, 'Ubaid Khoiri', '082312795667', 'Ubaid@gmail.com', 'Jl. Citra No. 66 Tamanan', 'Yogyakarta', 'DIY','55163');
 
+![image](https://user-images.githubusercontent.com/62320821/79437513-7afb5800-7ffc-11ea-8b3f-b3b0dd8da6d7.png)
+
