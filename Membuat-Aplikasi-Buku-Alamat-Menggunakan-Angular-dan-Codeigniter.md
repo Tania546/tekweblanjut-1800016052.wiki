@@ -48,6 +48,7 @@ Pengguna menekan tombol Tambah Alamat untuk membuat alamat baru kemudian sistem 
 ***
 # **Membuat Toolbar**
 Sekarang kita akan tambahkan tombol Buat Alamat yang diletakkan pada sisi kanan Toolbar. Untuk membuatnya ikuti langkah berikut :
+Tambahkan CSS pada file app.component.css dengan kode berikut ini
 
 ![image](https://user-images.githubusercontent.com/62320821/79413942-9140ee00-7fd3-11ea-888c-f572f305c2bb.png)
 
@@ -104,3 +105,4 @@ Tombol tersebut digunakan untuk memanggil fungsi buatAlamat() yang sudah dibuat 
 ![image](https://user-images.githubusercontent.com/62320821/79418652-5cd32f00-7fdf-11ea-9a25-c4cb026267eb.png)
 
 ***
+# **Dialog Detail Alamat**
