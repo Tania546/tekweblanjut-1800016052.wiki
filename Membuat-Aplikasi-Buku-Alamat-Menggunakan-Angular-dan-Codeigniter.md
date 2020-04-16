@@ -169,3 +169,8 @@ Tuliskan kode berikut ini pada file `api.service.ts.`
 ![image](https://user-images.githubusercontent.com/62320821/79434462-9ebc9f00-7ff8-11ea-86ae-5fcaeee5b9b2.png)
 
 Selanjutnya membuat fungsi di `api.service.ts`. Seperti gambar di bawah ini :
+
+![image](https://user-images.githubusercontent.com/62320821/79435178-88fba980-7ff9-11ea-8d84-a9ee8eb72e7b.png)
+
+Service yang di panggil pada fungsi tersebut adalah fungsi `status()` yang memanggil data dari server `http://localhost/rest-api/index.php/api/status.` pada browser
+Lalu jalankan Angular dan periksa Console pada browser. Klik bagian **Network** dan perhatikan gambar di bawah ini :
