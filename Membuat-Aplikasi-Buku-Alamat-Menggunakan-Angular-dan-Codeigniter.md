@@ -48,13 +48,13 @@ Pengguna menekan tombol Tambah Alamat untuk membuat alamat baru kemudian sistem 
 ***
 # **Membuat Toolbar**
 Sekarang kita akan tambahkan tombol Buat Alamat yang diletakkan pada sisi kanan Toolbar. Untuk membuatnya ikuti langkah berikut :
-Tambahkan CSS pada file app.component.css dengan kode berikut ini
+Tambahkan CSS pada file `app.component.css` dengan kode berikut ini
 
 ![image](https://user-images.githubusercontent.com/62320821/79413942-9140ee00-7fd3-11ea-888c-f572f305c2bb.png)
 
 Tambahkan modul komponen Button pada **app.module.ts** yaitu MatToolbarModule, MattButtonModule 
 
-Lalu Tambahkan button pada app.component.html didalam Toolbar, seperti gambar di bawah ini :
+Lalu Tambahkan button pada `app.component.html` didalam Toolbar, seperti gambar di bawah ini :
 
 ![image](https://user-images.githubusercontent.com/62320821/79414394-b41fd200-7fd4-11ea-88ac-98a4689407a8.png)
 
@@ -65,7 +65,7 @@ Card daftar alamat digunakan untuk menampilkan data alamat. Komponen yang duguna
 Membuat desain card pada `app.component.html.` Gambar pada `matListAvatar` mengarah pada folder `src/assets`. Oleh sebab itu Anda perlu menambahkan gambar dengan nama `avatar.png` agar gambar tersebut muncul sebagai avatar pada list yang dibuat.
 
 
-Menambahkan CSS pada app.component.css. CSS .container akan membuat tampilan card memiliki batas 100px di kanan dan kiri serta batas 50px di atas dan bawah.
+Menambahkan CSS pada `app.component.css.` CSS .container akan membuat tampilan card memiliki batas 100px di kanan dan kiri serta batas 50px di atas dan bawah.
 
 ![image](https://user-images.githubusercontent.com/62320821/79415943-b97f1b80-7fd8-11ea-93c4-59bfb979e8e7.png)
 
@@ -129,5 +129,25 @@ Lalu kita akan membuat dialog konfirmasi hapus data. Konfirmasi ini dilakukan un
 
 ![image](https://user-images.githubusercontent.com/62320821/79429795-38348280-7ff2-11ea-8b03-6c327e9b38e1.png)
 
-Ketiga, tambahkan kode HTML pada file `dialog-konfirmasi/dialog-konfirmasi.html.`
+Kemudian tambahkan kode HTML pada file `dialog-konfirmasi/dialog-konfirmasi.html.`
 
+![image](https://user-images.githubusercontent.com/62320821/79430347-0243ce00-7ff3-11ea-9a85-075437a7b5df.png)
+
+Selanjutnya menambahkan fungsi konfirmasi() pada dialog-konfirmasi/dialog-konfirmasi.ts untuk memberikan nilai true saat pengguna menekan tombol **Ya, Hapus!**.
+
+
+***
+# **Membuat Dialog Edit Data**
+Dialog edit data ini sama saja dengan dialog membuat data baru. Oleh karna itu, menu EDIT pada list alamat akan kita buat pada tahap selanjutnya
+
+***
+# **Komunikasi Angular dengan Server**
+Angular ini sebagai salah satu framework MVC dalam membangun aplikasi web berbasis Javascript merupakan teknologi yang sangat populer dan memiliki keunggulan dalam dokumentasi yang terstruktur dan lengkap. Dokumentasinya sendiri merupakan sumber belajar utama yang dapat diakses oleh pengguna Angular, belum lagi dukungan relawan dan komunitas yang banyak sekali merilis e-book gratis tentang belajar Angular. Banyak juga website dan channel Youtube yang memberikan pelajaran gratis tentang Angular.
+
+***
+# **Membuat API menggunakan Codeigniter**
+Pada tahap ini kalian akan menggunakan aplikasi xampp yang dapat membantu kalian membuat web service dengan mudah. sebelum melanjutkan ke tahap selanjutnya kalian jangan lupa mengaktifkan xampp terlebih dulu.
+
+API (Application Programming Interface) ini digunakan untuk media komunikasi antara aplikasi Angular dengan database. Hal ini dilakukan karena Angular tidak dapat berkomunikasi secara langsung dengan SQL database yang ada pada server. API bertugas untuk mengambil, menyimpan, memperbarui, atau menghapus data dari database jika ada permintaan dari aplikasi angular untuk kemudian memberikan respon kepada aplikasi Angular tentang permintaan yang dikirim.
+
+Kemudian kalian Unduh file dari repositori github https://github.com/faridsurya/restapi_codeigniter3. Ekstraksi file aplikasi dan pindahkan pada folder htdocs pada XAMPP. Ubah nama folder menjadi rest-api. 
