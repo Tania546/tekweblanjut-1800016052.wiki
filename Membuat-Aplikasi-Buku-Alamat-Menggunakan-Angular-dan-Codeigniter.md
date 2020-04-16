@@ -190,13 +190,13 @@ Kemudian coba buat data sample dengan mengeksekusi kode sql berikut ini:
 
 ![image](https://user-images.githubusercontent.com/62320821/79437513-7afb5800-7ffc-11ea-8b3f-b3b0dd8da6d7.png)
 
-Buka file pada application/config/database.php dan isikan buku_alamat pada atribut database sesuai dengan nama database yang sudah kita buat pada langkah pertama.
-
-![image](https://user-images.githubusercontent.com/62320821/79445279-9cf9d800-8006-11ea-8d64-3f63a44aa2d4.png)
-
 Maka hasilnya seperti gambar di bawah ini :
 
 ![image](https://user-images.githubusercontent.com/62320821/79437757-d3caf080-7ffc-11ea-856c-796b2957e631.png)
+
+Buka file pada application/config/database.php dan isikan buku_alamat pada atribut database sesuai dengan nama database yang sudah kita buat pada langkah pertama.
+
+![image](https://user-images.githubusercontent.com/62320821/79445279-9cf9d800-8006-11ea-8d64-3f63a44aa2d4.png)
 
 Selanjutnya buka file `application/controllers/Api.php`
 kode di atas itu merupakan contoh API yang siap digunakan. Kemudian buka di browser `http://localhost/rest-api/index.php/api/data`
@@ -215,3 +215,12 @@ Gambar di atas adalah respon data yang dihasilkan oleh fungsi `getData(). `
 Kemudian perbarui file `app.component.html` sehingga seperti pada kode berikut :
 
 ![image](https://user-images.githubusercontent.com/62320821/79440223-ef83c600-7fff-11ea-8b93-d008f6429a45.png)
+
+Coba lakukan penambahan data pada server, maka secara otomatis data akan tampil pada list yang sudah dibuat.
+
+![image](https://user-images.githubusercontent.com/62320821/79445585-1bef1080-8007-11ea-85b8-06dec95fd40b.png)
+
+***
+# **Menambahkan Data Baru**
+
+Fungsi simpan(data) akan mengirimkan data ke server dengan metode POST. Data tersebut akan diterima oleh aplikasi API Codeigniter melalui fungsi data_post() pada Class Api.php.
