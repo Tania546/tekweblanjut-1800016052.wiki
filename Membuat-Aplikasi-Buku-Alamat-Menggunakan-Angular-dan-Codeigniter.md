@@ -97,6 +97,7 @@ Membuat desain HTML untuk menambahkan alamat baru. Pada file `tambah-alamat/tamb
 Lalu Menambahkan perintah untuk menampilkan dialog dengan cara menambahkan kode pada file `app.component.ts`
 
 ![image](https://user-images.githubusercontent.com/62320821/79418428-d3236180-7fde-11ea-9732-663c7af5698a.png)
+
 Perintah diatas memanggil halaman TambahAlamatComponent yang ditampilkan dalam dialog.
 
 Tombol tersebut digunakan untuk memanggil fungsi buatAlamat() yang sudah dibuat pada proses sebelum ini. Tambahkan perintah `(click)="tambahAlamat()"` pada file `app.component.html.`
@@ -113,4 +114,7 @@ Dialog detail alamat digunakan untuk menampilkan data alamat secara detail.
 Buatlah komponen baru dengan menuliskan perintah berikut ini pada terminal.
 
  `ng generate component detail-alamat`
+![image](https://user-images.githubusercontent.com/62320821/79417333-f993cd80-7fdb-11ea-831d-5763dd9b8dbf.png)
+
+Tambahkan kode HTML berikut ini pada `detail-alamat.component.html` :
 
