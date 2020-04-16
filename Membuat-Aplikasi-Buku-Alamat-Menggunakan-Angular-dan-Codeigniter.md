@@ -233,3 +233,15 @@ buka file `tambah-alamat.component.ts.`
 MatDialogRef digunakan untuk menutup dialog setelah data berhasil disimpan oleh fungsi `simpan(data).`
 
 Kemudian buka file `tambah-alamat.component.html` dan sesuaikan kode menjadi seperti gambar di bawah ini :
+
+![image](https://user-images.githubusercontent.com/62320821/79447183-ae90af00-8009-11ea-9863-6b1e2bc9f773.png)
+
+Kita menggunakan `[(ngModel)]` untuk mengambil data input. Ada cara lain yaitu menggunakan FormBuilde
+Penyimpanan diletakkan pada tombol pada saat di klik yaitu dengan menjalankan fungsi `simpan(data).`
+Kemudian tambahkan modul Form pada `app.module.ts.` yaitu import { FormsModule, ReactiveFormsModule } from '@angular/forms';
+
+Membuat List Daftar Alamat Otomatis Diperbarui 
+Buka file `app.compponent.ts` maka tambahkan dialog dengan perintah `this.dialogRef.close(true);` 
+***
+# **Menampilkan Data**
+Buka dialog detail data pada file `app.component.html.`
