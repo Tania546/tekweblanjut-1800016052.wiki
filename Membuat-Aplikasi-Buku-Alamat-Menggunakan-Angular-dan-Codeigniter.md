@@ -16,6 +16,7 @@ Jika menggunakan Windows dapat di lakukan perintah `cd buku-alamat` , Lalu setel
 
 Setelah itu Buka browser Anda dan arahkan ke alamat `localhost:4200` , maka sudah dapat diakses melalui alamat domain
 `localhost` dengan port 4200
+
 ![image](https://user-images.githubusercontent.com/62320821/79412342-6eacd600-7fcf-11ea-8075-e297e9cad002.png)
 
 ***
@@ -36,6 +37,7 @@ Gambar di atas adalah hasil setelah melakukan dua langkah penerapan komponen des
 ***
 # **Membuat Desain UI**
 Desain User Interface (UI) yang akan kita buat adalah seperti pada gambar berikut :
+
 ![image](https://user-images.githubusercontent.com/62320821/79413698-d9134580-7fd2-11ea-8883-1ee6c5c835a8.png)
 
 Alur aktivitas yang akan kita buat adalah sebagai berikut :
@@ -61,6 +63,7 @@ MatCardModule,
 ],
 
 Tambahkan button pada app.component.html didalam Toolbar, seperti gambar di bawah ini :
+
 ![image](https://user-images.githubusercontent.com/62320821/79414394-b41fd200-7fd4-11ea-88ac-98a4689407a8.png)
 
 ***
@@ -71,6 +74,7 @@ Membuat desain card pada `app.component.html.` Gambar pada `matListAvatar` menga
 
 
 Menambahkan CSS pada app.component.css. CSS .container akan membuat tampilan card memiliki batas 100px di kanan dan kiri serta batas 50px di atas dan bawah.
+
 ![image](https://user-images.githubusercontent.com/62320821/79415943-b97f1b80-7fd8-11ea-93c4-59bfb979e8e7.png)
 
 Membuat list menu, yaiut daftar menu yang akan kita tampilkan adalah DETAIL, EDIT, dan DELETE. seperti gambar di bawah ini :
@@ -78,6 +82,7 @@ Membuat list menu, yaiut daftar menu yang akan kita tampilkan adalah DETAIL, EDI
 ![image](https://user-images.githubusercontent.com/62320821/79416187-5a6dd680-7fd9-11ea-8d22-90e6f4d28cfa.png)
 
 Tambahkan kode pada `app.module.ts`
+
 import {MatMenuModule} from '@angular/material/menu';
 @NgModule({
   ...
@@ -87,3 +92,5 @@ import {MatMenuModule} from '@angular/material/menu';
   ],
 ***
 # **Dialog Penambahan Alamat**
+Aplikasi ini menggunakan MatDialog untuk menambahkan data baru. Tampilan dialog yang akan kita buat adalah seperti pada gambar berikut :
+
