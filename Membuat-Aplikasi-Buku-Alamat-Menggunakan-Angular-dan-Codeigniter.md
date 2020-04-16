@@ -227,3 +227,9 @@ Coba lakukan penambahan data pada server, maka secara otomatis data akan tampil 
 Fungsi` simpan(data)` akan mengirimkan data ke server dengan metode POST. Data tersebut akan diterima oleh aplikasi API Codeigniter melalui fungsi data_post() pada Class `Api.php.`
 
 buka file `tambah-alamat.component.ts.`
+
+![image](https://user-images.githubusercontent.com/62320821/79446736-f236e900-8008-11ea-84ac-b0de7e3d37ab.png)
+
+MatDialogRef digunakan untuk menutup dialog setelah data berhasil disimpan oleh fungsi `simpan(data).`
+
+Kemudian buka file `tambah-alamat.component.html` dan sesuaikan kode menjadi seperti gambar di bawah ini :
