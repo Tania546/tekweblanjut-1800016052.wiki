@@ -263,3 +263,7 @@ Selanjutnya buka file `detail-alamat.component.html`, seperti gambar di bawah in
 ***
 # **Memperbarui  Data**
 Sesuaikan file `tambah-alamat.component.ts` menjadi seperti gambar di bawah ini :
+
+![image](https://user-images.githubusercontent.com/62320821/79456217-4eedd000-8018-11ea-89fd-bfd8c3ca89d1.png)
+
+Variabel `data` akan diisi oleh data detail alamat jika nilai variabel itemData bernilai `null`. Lalu jangan lupa memodifikasi file `app.component.ts` untuk fungsi` buatAlamat()`agar fungsi `simpan(data)` memiliki dua fungsi.
