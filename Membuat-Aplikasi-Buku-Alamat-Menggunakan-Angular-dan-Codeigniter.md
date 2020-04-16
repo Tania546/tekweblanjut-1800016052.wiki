@@ -174,3 +174,9 @@ Selanjutnya membuat fungsi di `api.service.ts`. Seperti gambar di bawah ini :
 
 Service yang di panggil pada fungsi tersebut adalah fungsi `status()` yang memanggil data dari server `http://localhost/rest-api/index.php/api/status.` pada browser
 Lalu jalankan Angular dan periksa Console pada browser. Klik bagian **Network** dan perhatikan gambar di bawah ini :
+
+![image](https://user-images.githubusercontent.com/62320821/79436114-aa10ca00-7ffa-11ea-8afc-417e6b271017.png)
+
+***
+# **Menampilkan Data Server**
+Pertama, Membuat Mysql database. Untuk melakukan hal ini, buatlah data pada Mysql database. Buka aplikasi `Phpmyadmin` melalui browser dengan alamat `localhost/phpmyadmin.` Buatlah database baru dengan nama `buku_alamat.`
