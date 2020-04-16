@@ -284,3 +284,5 @@ Pertama buka cmd lalu tuliskan perintah sebagai berikut :
 `ng build --base-href ./`
 
 Maka Perintah tersebut akan menciptkan `dist` pada proyek Angular
+
+![image](https://user-images.githubusercontent.com/62320821/79458062-785c2b00-801b-11ea-801d-e1778a6b30c9.png)
