@@ -245,3 +245,8 @@ Buka file `app.compponent.ts` maka tambahkan dialog dengan perintah `this.dialog
 ***
 # **Menampilkan Data**
 Buka dialog detail data pada file `app.component.html.`
+
+![image](https://user-images.githubusercontent.com/62320821/79453696-3b406a80-8014-11ea-9545-84da0a068650.png)
+
+Kemudian buka file `app.component.ts` dan tambahkan Atribut `data:item` pada object `dialogRef` yang akan mengirimkan data item ke komponen dialog detail data.
+Lalu bukalah file pada file `detail-alamat.component.ts` dan sesuaikan kode seperti gambar berikut :
