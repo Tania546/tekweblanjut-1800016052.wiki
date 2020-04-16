@@ -180,3 +180,9 @@ Lalu jalankan Angular dan periksa Console pada browser. Klik bagian **Network** 
 ***
 # **Menampilkan Data Server**
 Pertama, Membuat Mysql database. Untuk melakukan hal ini, buatlah data pada Mysql database. Buka aplikasi `Phpmyadmin` melalui browser dengan alamat `localhost/phpmyadmin.` Buatlah database baru dengan nama `buku_alamat.`
+
+![image](https://user-images.githubusercontent.com/62320821/79436754-7bdfba00-7ffb-11ea-860d-e76a29d45004.png)
+
+Kemudian coba buat data sample dengan mengeksekusi kode sql berikut ini:
+ INSERT INTO `alamat` (`id`, `nama`, `hp`, `email`, `alamat`, `kota`, `propinsi`,`kodepos`) VALUES (NULL, 'Ubaid Khoiri', '082312795667', 'Ubaid@gmail.com', 'Jl. Citra No. 66 Tamanan', 'Yogyakarta', 'DIY','55163');
+
