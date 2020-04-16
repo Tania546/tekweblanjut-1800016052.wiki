@@ -89,3 +89,8 @@ Membuat Component baru untuk membuat desain dialog. Melalui terminal,tuliskan pe
 ![image](https://user-images.githubusercontent.com/62320821/79416885-f6e4a880-7fda-11ea-816e-a3412c8599fe.png)
 
 Pada saat komponen baru dibuat, secara otomatis sistem Angular juga menambahkan kode baru pada `app.module.ts.` Karena komponen baru tersebut akan ditampilkan sebagai Dialog maka kita perlu menambahkan komponen tersebut pada atribut `EntryComponents` yang ada pada `app.module.ts.`
+
+![image](https://user-images.githubusercontent.com/62320821/79418042-ceaa7900-7fdd-11ea-8725-fb9fed057f11.png)
+
+Membuat desain HTML untuk menambahkan alamat baru. Pada file `tambah-alamat/tambah-alamat.component.html`
+Lalu Menambahkan perintah untuk menampilkan dialog dengan cara menambahkan kode pada file `app.component.ts`
