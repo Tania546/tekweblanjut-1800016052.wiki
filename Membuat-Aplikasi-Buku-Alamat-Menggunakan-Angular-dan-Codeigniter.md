@@ -148,7 +148,9 @@ Angular ini sebagai salah satu framework MVC dalam membangun aplikasi web berbas
 
 ***
 # **Membuat API menggunakan Codeigniter**
-Pada tahap ini kalian akan menggunakan aplikasi xampp yang dapat membantu kalian membuat web service dengan mudah. sebelum melanjutkan ke tahap selanjutnya kalian jangan lupa mengaktifkan xampp terlebih dulu.
+Pada tahap ini kalian akan menggunakan aplikasi xampp yang dapat membantu kalian membuat web service dengan mudah. sebelum melanjutkan ke tahap selanjutnya kalian **jangan lupa mengaktifkan xampp terlebih dulu.** seperti gambar di bawah ini :
+
+![image](https://user-images.githubusercontent.com/62320821/79459585-b0fd0400-801d-11ea-8e63-5fb3e1f1f55d.png)
 
 API (Application Programming Interface) ini digunakan untuk media komunikasi antara aplikasi Angular dengan database. Hal ini dilakukan karena Angular tidak dapat berkomunikasi secara langsung dengan SQL database yang ada pada server. API bertugas untuk mengambil, menyimpan, memperbarui, atau menghapus data dari database jika ada permintaan dari aplikasi angular untuk kemudian memberikan respon kepada aplikasi Angular tentang permintaan yang dikirim.
 
