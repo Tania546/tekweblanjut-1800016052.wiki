@@ -107,7 +107,10 @@ Tombol tersebut digunakan untuk memanggil fungsi buatAlamat() yang sudah dibuat 
 ***
 # **Dialog Detail Alamat**
 
+![image](https://user-images.githubusercontent.com/62320821/79428015-c3604900-7fef-11ea-87c0-33d27f6c3516.png)
 
 Dialog detail alamat digunakan untuk menampilkan data alamat secara detail.
 Buatlah komponen baru dengan menuliskan perintah berikut ini pada terminal.
+
  `ng generate component detail-alamat`
+
