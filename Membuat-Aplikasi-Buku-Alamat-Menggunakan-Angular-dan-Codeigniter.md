@@ -54,6 +54,7 @@ Sekarang kita akan tambahkan tombol Buat Alamat yang diletakkan pada sisi kanan 
 Tambahkan modul komponen Button pada **app.module.ts**
 
 import {MatToolbarModule} from '@angular/material/toolbar';
+
 import {MatButtonModule} from '@angular/material/button';
 
 imports: [
@@ -84,6 +85,7 @@ Membuat list menu, yaiut daftar menu yang akan kita tampilkan adalah DETAIL, EDI
 Tambahkan kode pada `app.module.ts`
 
 import {MatMenuModule} from '@angular/material/menu';
+
 @NgModule({
   ...
   imports: [
@@ -93,4 +95,10 @@ import {MatMenuModule} from '@angular/material/menu';
 ***
 # **Dialog Penambahan Alamat**
 Aplikasi ini menggunakan MatDialog untuk menambahkan data baru. Tampilan dialog yang akan kita buat adalah seperti pada gambar berikut :
+
+![image](https://user-images.githubusercontent.com/62320821/79416698-77ef7000-7fda-11ea-81e7-21c7e2270429.png)
+
+Membuat Component baru untuk membuat desain dialog. Melalui terminal,tuliskan perintah berikut 👍 
+
+ `ng generate component tambah-alamat`
 
