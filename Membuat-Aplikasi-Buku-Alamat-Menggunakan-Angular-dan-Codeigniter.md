@@ -197,3 +197,7 @@ kode di atas itu merupakan contoh API yang siap digunakan. Kemudian buka di brow
 
 Menampilkan Data pada Aplikasi Angular
 Pertama perbarui pada file `api.service.ts` sehingga menjadi seperti gambar di bawah ini :
+
+![image](https://user-images.githubusercontent.com/62320821/79439031-8c456400-7ffe-11ea-9f13-9e5b912b5249.png)
+
+Lalu jalankan aplikasi Angular dan coba periksa apakah data alamat nya ada yang salah atau data yang sudah tersedia dengan memeriksa **Network** pada browser
