@@ -118,3 +118,11 @@ Buatlah komponen baru dengan menuliskan perintah berikut ini pada terminal.
 
 Tambahkan kode HTML berikut ini pada `detail-alamat.component.html` :
 
+![image](https://user-images.githubusercontent.com/62320821/79428942-138bdb00-7ff1-11ea-87d2-e98d8bca3997.png)
+
+Setelah itu tambahkan komponen `DetailAlamatComponent` pada `EntryComponents` dalam file `app.module.ts.` Tambahkan juga komponen `DetailAlamatComponent` pada `app.component.ts` dan buat juga fungsi untuk membuka dialog.
+Kemudian panggil fungsi `detailAlamat()` melalui tombol DETAIL pada list menu.
+
+Lalu kita akan membuat dialog konfirmasi hapus data. Konfirmasi ini dilakukan untuk menghapus data dan memastikan bahwa pengguna benar-benar akan menghapus data.
+ `ng generate component dialog-konfirmasi`
+
