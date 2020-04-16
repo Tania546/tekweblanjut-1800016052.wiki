@@ -207,3 +207,5 @@ Lalu jalankan aplikasi Angular dan coba periksa apakah data alamat nya ada yang 
 Gambar di atas adalah respon data yang dihasilkan oleh fungsi `getData(). `
 
 Kemudian perbarui file `app.component.html` sehingga seperti pada kode berikut :
+
+![image](https://user-images.githubusercontent.com/62320821/79440223-ef83c600-7fff-11ea-8b93-d008f6429a45.png)
