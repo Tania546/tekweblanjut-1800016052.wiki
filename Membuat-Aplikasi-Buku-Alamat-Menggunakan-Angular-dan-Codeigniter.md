@@ -95,7 +95,14 @@ Pada saat komponen baru dibuat, secara otomatis sistem Angular juga menambahkan 
 Membuat desain HTML untuk menambahkan alamat baru. Pada file `tambah-alamat/tambah-alamat.component.html`
 Lalu Menambahkan perintah untuk menampilkan dialog dengan cara menambahkan kode pada file `app.component.ts`
 
-![image](https://user-images.githubusercontent.com/62320821/79418428-d3236180-7fde-11ea-9732-663c7af5698a.png)
+![image](https://user-images.githubusercontent.com/62320821/7941842
+***
+8-d3236180-7fde-11ea-9732-663c7af5698a.png)
 Perintah diatas memanggil halaman TambahAlamatComponent yang ditampilkan dalam dialog.
 
 Tombol tersebut digunakan untuk memanggil fungsi buatAlamat() yang sudah dibuat pada proses sebelum ini. Tambahkan perintah `(click)="tambahAlamat()"` pada file `app.component.html.`
+
+
+![image](https://user-images.githubusercontent.com/62320821/79418652-5cd32f00-7fdf-11ea-9a25-c4cb026267eb.png)
+
+***
