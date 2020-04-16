@@ -234,7 +234,7 @@ MatDialogRef digunakan untuk menutup dialog setelah data berhasil disimpan oleh 
 
 Kemudian buka file `tambah-alamat.component.html` dan sesuaikan kode menjadi seperti gambar di bawah ini :
 
-![image](https://user-images.githubusercontent.com/62320821/79447183-ae90af00-8009-11ea-9863-6b1e2bc9f773.png)
+![image](https://user-images.githubusercontent.com/62320821/79455800-9e7fcc00-8017-11ea-98db-db2e37f3c796.png)
 
 Kita menggunakan `[(ngModel)]` untuk mengambil data input. Ada cara lain yaitu menggunakan FormBuilde
 Penyimpanan diletakkan pada tombol pada saat di klik yaitu dengan menjalankan fungsi `simpan(data).`
