@@ -124,6 +124,8 @@ Tambahkan kode HTML berikut ini pada `detail-alamat.component.html` :
 Setelah itu tambahkan komponen `DetailAlamatComponent` pada `EntryComponents` dalam file `app.module.ts.` Tambahkan juga komponen `DetailAlamatComponent` pada `app.component.ts` dan buat juga fungsi untuk membuka dialog.
 Kemudian panggil fungsi `detailAlamat()` melalui tombol DETAIL pada list menu.
 
+![image](https://user-images.githubusercontent.com/62320821/79444515-75564000-8005-11ea-896e-fb988f13df69.png)
+
 Lalu kita akan membuat dialog konfirmasi hapus data. Konfirmasi ini dilakukan untuk menghapus data dan memastikan bahwa pengguna benar-benar akan menghapus data.
  `ng generate component dialog-konfirmasi`
 
