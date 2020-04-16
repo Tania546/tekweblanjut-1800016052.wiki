@@ -291,3 +291,4 @@ Maka Perintah tersebut akan menciptkan `dist` pada proyek Angular
 
 Kemudian jangan lupa pindahkan isi folder tersebut pada folder `htdocs` pada `Xampp`. Pastikan nama folder pada `htdocs` adalah `buku-alamat.` Akses melalui browser dengan alamat `localhost/buku-alamat`
 
+![image](https://user-images.githubusercontent.com/62320821/79459500-9165db80-801d-11ea-8435-aa9a2873369b.png)
