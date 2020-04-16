@@ -34,7 +34,17 @@ Gambar di atas adalah hasil setelah melakukan dua langkah penerapan komponen des
 ***
 # **Membuat Desain UI**
 Desain User Interface (UI) yang akan kita buat adalah seperti pada gambar berikut :
+![image](https://user-images.githubusercontent.com/62320821/79413698-d9134580-7fd2-11ea-8883-1ee6c5c835a8.png)
 
+Alur aktivitas yang akan kita buat adalah sebagai berikut :
+
+Pengguna menekan tombol Tambah Alamat untuk membuat alamat baru kemudian sistem membuka dialog yang berisi formulir data alamat.
+1. Setiap daftar alamat berisi 3 menu yaitu DETAIL, EDIT, dan DELETE. Menu detail akan membuka dialog detail alamat. 
+2. Menu Edit akan membuka dialog edit data. Menu delete akan membuka dialog konfirmasi penghapusan data.
+
+***
+# **Membuat Toolbar**
+Sekarang kita akan tambahkan tombol Buat Alamat yang diletakkan pada sisi kanan Toolbar. Untuk membuatnya ikuti langkah berikut :
 
 
 
